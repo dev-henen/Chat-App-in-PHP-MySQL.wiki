@@ -22,10 +22,7 @@ Certainly! Here's a step-by-step guide on how to access the application:
    ```php
    // config.php
 
-   $dbHost = "localhost";
-   $dbUser = "your_username";
-   $dbPassword = "your_password";
-   $dbName = "your_database_name";
+    $database = new Connection('database_host', 'database_username', 'database_password', 'database_name');
    ```
 
 6. **Set Environment Variable:**
