@@ -29,7 +29,7 @@ Certainly! Here's a step-by-step guide on how to access the application:
    Add the PHP executable path to the system environment variables. For example, set the path to `C:\xampp\php`.
 
 7. **Run the Application:**
-   Open the command prompt and navigate to the folder where your application is located. Run the following command:
+   Open the command prompt and navigate to the folder where the application is located. Run the following command:
 
    ```bash
    php -S localhost:3000
@@ -38,7 +38,7 @@ Certainly! Here's a step-by-step guide on how to access the application:
    This command starts a built-in PHP web server on `localhost:3000`.
 
 8. **Access the Application:**
-   Open a web browser and navigate to `http://localhost:3000` to access your application.
+   Open a web browser and navigate to `http://localhost:3000` to access the application.
 
 Ensure that all the mentioned steps are followed carefully to successfully set up and run the application. If any issues arise, double-check the configurations and make necessary adjustments.
 
